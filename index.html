@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+    <main class="wrap">
+        <section class="panel">
+            <h1>Pomodoro Timer</h1>
+                <p class="muted">25 min foco / 5 min descanso • Teclas: Iniciar/pausar <kbd>Espacio</kbd>, reiniciar <kbd>R</kbd>, alternar <kbd>T</kbd>.</p>
+
+                <div class="mode">
+                    <button class="chip active" data-mode="work" aria-pressed="true">Foco 25</button>
+                    <button class="chip" data-mode="break" aria-pressed="false">Descanso 5</button>
+                </div>
+
+                <div class="timer" aria-live="polite" aria-atomic="true">
+                    <span id="min">25</span><span class="sep">:</span><span id="sec">00</span>
+                </div>
+                <div class="controls">
+                    <button id="start" class="btn">Iniciar</button>
+                    <button id="pause" class="btn ghost" disabled>Pausar</button>
+                    <button id="reset" class="btn ghost">Reiniciar</button>
+                </div>
+
+                <footer class="foot muted">
+                    <small>Tip: alterna modo con la tecla <kbd>T</kbd>.</small>
+                </footer>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
